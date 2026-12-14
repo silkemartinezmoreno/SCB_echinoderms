@@ -1,0 +1,11 @@
+{
+  "title": "Data and code for: Host identity drives spatial distribution and composition of subcuticular bacteria in echinoderms",
+  "upload_type": "dataset",
+  "description": "<p>Processed 16S rRNA gene data (OTU table, taxonomy and sample metadata) and R code to reproduce the statistical analyses of the manuscript &quot;Host identity drives spatial distribution and composition of subcuticular bacteria in echinoderms&quot;. Run <code>run_all.R</code> to regenerate the files in <code>results/</code>.</p><p>Raw sequences: NCBI BioProject PRJNA1454003.</p><p>Data and results are licensed under CC BY 4.0 and the code under the MIT License. The host phylogeny was obtained from TimeTree 5 and is not covered by these licenses.</p>",
+  "creators": [
+    {"name": "Martínez-Moreno, Silke", "orcid": "0000-0001-8936-0907"}
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["echinoderms", "subcuticular bacteria", "holobiont", "host specificity", "16S rRNA"]
+}
