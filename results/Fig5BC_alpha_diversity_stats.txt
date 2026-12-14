@@ -1,0 +1,66 @@
+===== Chao1 =====
+
+	Shapiro-Wilk normality test
+
+data:  div$chao1
+W = 0.98832, p-value = 0.8995
+
+                     test          F df1 df2   p.value
+1 Levene (Brown-Forsythe) 0.04445685   3  46 0.9873825
+            Df  Sum Sq Mean Sq F value   Pr(>F)    
+sp           3 6712749 2237583   10.31 2.62e-05 ***
+Residuals   46 9982615  217013                     
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = chao1 ~ sp, data = div)
+
+$sp
+                                                   diff       lwr       upr
+Marthasterias_glacialis-Ophioderma_longicauda -15.64865 -695.7630  664.4657
+Arbacia_lixula-Ophioderma_longicauda           32.47180 -675.4137  740.3573
+Holothuria_tubulosa-Ophioderma_longicauda     739.09268  134.5466 1343.6388
+Arbacia_lixula-Marthasterias_glacialis         48.12045 -540.8759  637.1168
+Holothuria_tubulosa-Marthasterias_glacialis   754.74133  295.0775 1214.4051
+Holothuria_tubulosa-Arbacia_lixula            706.62088  206.7838 1206.4580
+                                                  p adj
+Marthasterias_glacialis-Ophioderma_longicauda 0.9999159
+Arbacia_lixula-Ophioderma_longicauda          0.9993368
+Holothuria_tubulosa-Ophioderma_longicauda     0.0109512
+Arbacia_lixula-Marthasterias_glacialis        0.9963012
+Holothuria_tubulosa-Marthasterias_glacialis   0.0003888
+Holothuria_tubulosa-Arbacia_lixula            0.0025468
+
+
+===== Shannon =====
+
+	Shapiro-Wilk normality test
+
+data:  div$shannon
+W = 0.92218, p-value = 0.00283
+
+                     test         F df1 df2   p.value
+1 Levene (Brown-Forsythe) 0.7974359   3  46 0.5016532
+
+	Kruskal-Wallis rank sum test
+
+data:  shannon by sp
+Kruskal-Wallis chi-squared = 29.598, df = 3, p-value = 1.676e-06
+
+
+	Pairwise comparisons using Wilcoxon rank sum exact test 
+
+data:  div$shannon and div$sp 
+
+                        Ophioderma_longicauda Marthasterias_glacialis
+Marthasterias_glacialis 0.595                 -                      
+Arbacia_lixula          1.000                 1.000                  
+Holothuria_tubulosa     0.046                 3.3e-06                
+                        Arbacia_lixula
+Marthasterias_glacialis -             
+Arbacia_lixula          -             
+Holothuria_tubulosa     6.9e-05       
+
+P value adjustment method: bonferroni 

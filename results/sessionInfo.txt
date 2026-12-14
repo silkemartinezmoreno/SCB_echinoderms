@@ -1,0 +1,23 @@
+R version 4.2.2 (2022-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64 (64-bit)
+Running under: Windows 10 x64 (build 26300)
+
+Matrix products: default
+
+locale:
+[1] LC_COLLATE=Spanish_Spain.utf8  LC_CTYPE=Spanish_Spain.utf8   
+[3] LC_MONETARY=Spanish_Spain.utf8 LC_NUMERIC=C                  
+[5] LC_TIME=Spanish_Spain.utf8    
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] multcompView_0.1-11 ape_5.8-1           vegan_2.7-3        
+[4] permute_0.9-10     
+
+loaded via a namespace (and not attached):
+ [1] MASS_7.3-58.1   compiler_4.2.2  Matrix_1.5-1    parallel_4.2.2 
+ [5] tools_4.2.2     mgcv_1.8-41     Rcpp_1.1.1      splines_4.2.2  
+ [9] nlme_3.1-160    grid_4.2.2      digest_0.6.39   cluster_2.1.4  
+[13] lattice_0.20-45

@@ -1,0 +1,33 @@
+===== Host phylogeny vs core SCB (species means) =====
+
+Mantel statistic based on Pearson's product-moment correlation 
+
+Call:
+mantel(xdis = as.dist(host_dist), ydis = as.dist(microb_dist),      method = "pearson", permutations = 9999) 
+
+Mantel statistic r: -0.2682 
+      Significance: 0.75 
+
+Upper quantiles of permutations (null model):
+  90%   95% 97.5%   99% 
+0.881 0.938 0.945 0.945 
+Permutation: free
+Number of permutations: 23
+
+
+===== Host phylogeny vs all SCB (species means) =====
+
+Mantel statistic based on Pearson's product-moment correlation 
+
+Call:
+mantel(xdis = as.dist(host_dist), ydis = as.dist(microb_dist),      method = "pearson", permutations = 9999) 
+
+Mantel statistic r: 0.2091 
+      Significance: 0.41667 
+
+Upper quantiles of permutations (null model):
+  90%   95% 97.5%   99% 
+0.636 0.684 0.689 0.689 
+Permutation: free
+Number of permutations: 23
+

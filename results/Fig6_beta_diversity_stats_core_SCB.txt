@@ -1,0 +1,83 @@
+===== core_SCB =====
+
+--- PERMANOVA (sequential): ~ sp + site ---
+Permutation test for adonis under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = d ~ sp + site, data = meta, permutations = n_perm, by = "terms")
+         Df SumOfSqs      R2       F Pr(>F)    
+sp        3  10.3405 0.61445 29.8170  0.001 ***
+site      9   2.2111 0.13139  2.1252  0.002 ** 
+Residual 37   4.2772 0.25416                   
+Total    49  16.8287 1.00000                   
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+--- PERMDISP: host species ---
+
+Permutation test for homogeneity of multivariate dispersions
+Permutation: free
+Number of permutations: 999
+
+Response: Distances
+          Df  Sum Sq  Mean Sq      F N.Perm Pr(>F)  
+Groups     3 0.21022 0.070072 3.4395    999  0.023 *
+Residuals 46 0.93716 0.020373                       
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+--- PERMDISP: site ---
+
+Permutation test for homogeneity of multivariate dispersions
+Permutation: free
+Number of permutations: 999
+
+Response: Distances
+          Df Sum Sq  Mean Sq      F N.Perm Pr(>F)
+Groups     9 0.2024 0.022489 0.4751    999  0.909
+Residuals 40 1.8933 0.047333                     
+
+--- Marginal PERMANOVA: ~ sp + site, by = 'margin' ---
+Permutation test for adonis under reduced model
+Marginal effects of terms
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = d ~ sp + site, data = meta, permutations = n_perm, by = "margin")
+         Df SumOfSqs      R2       F Pr(>F)    
+sp        3   9.1269 0.54234 26.3175  0.001 ***
+site      9   2.2111 0.13139  2.1252  0.002 ** 
+Residual 37   4.2772 0.25416                   
+Total    49  16.8287 1.00000                   
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+--- PERMANOVA site, permutations restricted within host species ---
+Permutation test for adonis under reduced model
+Blocks:  meta$sp 
+Permutation: free
+Number of permutations: 199
+
+adonis2(formula = d ~ site, data = meta, permutations = how(blocks = meta$sp, nperm = n_perm_restricted))
+         Df SumOfSqs     R2      F Pr(>F)   
+Model     9   3.4247 0.2035 1.1355  0.005 **
+Residual 40  13.4040 0.7965                 
+Total    49  16.8287 1.0000                 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+--- PERMANOVA host species, permutations restricted within site ---
+Permutation test for adonis under reduced model
+Blocks:  factor(meta$site) 
+Permutation: free
+Number of permutations: 199
+
+adonis2(formula = d ~ sp, data = meta, permutations = how(blocks = factor(meta$site), nperm = n_perm_restricted))
+         Df SumOfSqs      R2      F Pr(>F)   
+Model     3  10.3405 0.61445 24.437  0.005 **
+Residual 46   6.4882 0.38555                 
+Total    49  16.8287 1.00000                 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
